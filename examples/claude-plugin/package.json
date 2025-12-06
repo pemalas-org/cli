@@ -1,0 +1,33 @@
+{
+    "name": "@pemalas/claude-plugin",
+    "version": "1.0.0",
+    "description": "Claude AI agent plugin for Pemalas editor",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "scripts": {
+        "build": "tsc",
+        "dev": "ts-node src/index.ts",
+        "test": "jest"
+    },
+    "keywords": [
+        "pemalas",
+        "plugin",
+        "claude",
+        "ai",
+        "anthropic"
+    ],
+    "author": "Pemalas Team",
+    "license": "MIT",
+    "dependencies": {
+        "@anthropic-ai/sdk": "^0.9.1",
+        "@pemalas/editor": "^1.0.0"
+    },
+    "devDependencies": {
+        "@types/node": "^18.11.9",
+        "typescript": "^4.9.3",
+        "ts-node": "^10.9.1"
+    },
+    "peerDependencies": {
+        "@pemalas/editor": ">=1.0.0"
+    }
+}

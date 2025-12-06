@@ -1,0 +1,7 @@
+#!/usr/bin/env node
+
+/**
+ * Pemalas CLI executable
+ */
+
+require('../dist/index.js');
